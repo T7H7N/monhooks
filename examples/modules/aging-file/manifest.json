@@ -1,0 +1,8 @@
+{
+  "name": "aging-file",
+  "cadence": {"type": "interval", "seconds": 60},
+  "execution": {"type": "file_mirror", "path": "signal.txt"},
+  "health_max_age": 86400,
+  "priority": 10,
+  "notify_failure": true
+}

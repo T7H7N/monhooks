@@ -1,0 +1,11 @@
+{
+  "name": "sample-command",
+  "cadence": {"type": "interval", "seconds": 60},
+  "execution": {
+    "type": "script",
+    "argv": ["{python}", "-B", "workspace_summary.py"],
+    "success": {"type": "output", "contains": "sample command completed"}
+  },
+  "timeout_seconds": 5,
+  "notify_failure": true
+}

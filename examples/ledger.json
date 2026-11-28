@@ -1,0 +1,33 @@
+{
+  "routines": [
+    {
+      "name": "check the sample signal",
+      "owner": "operator",
+      "purpose": "Report a sample file that has stopped changing.",
+      "kind": "module",
+      "ref": "aging-file",
+      "expected_seconds": 86400,
+      "evidence": {"type": "module_success"}
+    },
+    {
+      "name": "check available space",
+      "owner": "operator",
+      "purpose": "Report low free space in the workspace.",
+      "kind": "module",
+      "ref": "free-space",
+      "expected_seconds": 120,
+      "grace_seconds": 30,
+      "evidence": {"type": "module_success"}
+    },
+    {
+      "name": "exercise the command wrapper",
+      "owner": "operator",
+      "purpose": "Run a small command and record its exit code.",
+      "kind": "module",
+      "ref": "sample-command",
+      "expected_seconds": 60,
+      "grace_seconds": 30,
+      "evidence": {"type": "module_success"}
+    }
+  ]
+}

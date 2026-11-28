@@ -1,0 +1,8 @@
+{
+  "tick_seconds": 5,
+  "notifier": {
+    "type": "file",
+    "path": "logs/notifications.jsonl",
+    "cooldown_minutes": 10
+  }
+}

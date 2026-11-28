@@ -1,0 +1,8 @@
+{
+  "name": "free-space",
+  "cadence": {"type": "interval", "seconds": 120},
+  "execution": {"type": "function", "file": "check.py"},
+  "timeout_seconds": 5,
+  "priority": 20,
+  "notify_failure": true
+}
