@@ -123,7 +123,7 @@ class Workspace(unittest.TestCase):
         write_json(self.root / "monhooks.json", {"notifier": {"type": "file", "path": "messages.jsonl"}})
 
         def runner(argv, folder, seconds, output):
-            self.assertEqual(folder, path)
+            self.assertEqual(Path(folder).resolve(), path.resolve())
             request = read_json(Path(argv[-2]))
             self.assertEqual(request["name"], "sample")
             self.assertEqual(request["started_at"], 100)
