@@ -1,8 +1,41 @@
-# Monhooks
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="monhooks">
+</picture></h1>
 
-[English](README.md)
+PC의 자동 작업을 실행하고, 기대한 결과가 제때 남았는지 확인합니다.
 
-Monhooks는 PC의 작은 자동 작업을 주기적으로 실행하고, 등록 대장과 실제 모듈·예약 작업·성공 흔적을 대조합니다. 다른 작업이 계속 도는 동안 조용히 사라지거나 결과 갱신이 멈춘 작업을 드러냅니다.
+[![MIT](https://img.shields.io/badge/license-MIT-776916?style=flat)](LICENSE) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-776916?style=flat) ![Standard library](https://img.shields.io/badge/dependencies-stdlib-776916?style=flat) [![Tests on main](https://img.shields.io/github/actions/workflow/status/T7H7N/monhooks/tests.yml?branch=main&label=tests&style=flat)](https://github.com/T7H7N/monhooks/actions/workflows/tests.yml)
+
+**[빠른 시작](#빠른-시작)**　·　[English](README.md)
+
+### 어떤 문제를 푸나요?
+
+Monhooks는 PC의 작은 자동 작업을 주기적으로 실행하고, 등록 대장과 실제 모듈·예약 작업·성공 흔적을 대조합니다.  
+다른 작업이 계속 도는 동안 조용히 사라지거나 결과 갱신이 멈춘 작업을 드러냅니다.  
+예약이 그대로 남아 있어도 성공 기록의 갱신이 멈췄는지 확인할 수 있습니다.
+
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>실행 주기</strong><br>모듈 폴더마다 실행할 시점과 명령을 정합니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>작업 대장</strong><br>등록한 작업이 사라졌거나 성공 기록이 오래됐는지 확인합니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>워치독</strong><br>코어의 종료와 심박 지연을 감시합니다.</td>
+</tr>
+</table>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
+  <img src="docs/assets/workflow.svg" alt="Module execution, success evidence, and ledger checks">
+</picture>
+
+실행기는 주기가 된 모듈을 처리합니다. 대장 검사는 별도로 실행해 목록과 성공 기록을 대조합니다.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="A ledger check reports the sample command as healthy">
+</picture>
+
+예제 폴더에서 대장을 확인한 출력 중 sample-command의 결과입니다.
 
 ## 빠른 시작
 

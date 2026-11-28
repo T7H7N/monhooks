@@ -1,8 +1,37 @@
-# Monhooks
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="monhooks">
+</picture></h1>
 
-[Korean](README.ko.md)
+Run desktop routines and see which ones have stopped producing results.
 
-Monhooks runs small desktop automation modules and compares a ledger of expected routines with the modules, scheduled jobs, and success evidence it can see. A routine can disappear or stop updating its success marker while the rest of the workspace keeps running. The ledger gives that condition a visible result.
+[![MIT](https://img.shields.io/badge/license-MIT-776916?style=flat)](LICENSE) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-776916?style=flat) ![Standard library](https://img.shields.io/badge/dependencies-stdlib-776916?style=flat) [![Tests on main](https://img.shields.io/github/actions/workflow/status/T7H7N/monhooks/tests.yml?branch=main&label=tests&style=flat)](https://github.com/T7H7N/monhooks/actions/workflows/tests.yml)
+
+**[Get started](#quick-start)**　·　[Korean](README.ko.md)
+
+### What it solves
+
+Monhooks runs small desktop automation modules and compares a ledger of expected routines with the modules, scheduled jobs, and success evidence it can see.  
+A routine can disappear or stop updating its success marker while the rest of the workspace keeps running.  
+The ledger gives that condition a visible result.
+
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>Cadence</strong><br>Set a schedule and a command for each module folder.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>Routine ledger</strong><br>Find missing jobs and overdue success records.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>Watchdog</strong><br>Watch for a core exit or a late heartbeat.</td>
+</tr>
+</table>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
+  <img src="docs/assets/workflow.svg" alt="Module execution, success evidence, and ledger checks">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="A ledger check reports the sample command as healthy">
+</picture>
 
 ## Quick start
 
